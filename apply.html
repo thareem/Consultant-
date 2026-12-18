@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Apply Now | Shahbaz Consultant & Advisor</title>
+
+    <meta name="description" content="Submit an enquiry for tax filing, SECP registration, NTN, STRN, PRA services, import-export, or web development.">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="site-header">
+    <div class="container nav-wrap">
+
+        <a href="index.html" class="brand">
+            <span class="brand-mark">SA</span>
+            <span>
+                SHAHBAZ
+                <small>CONSULTANT & ADVISOR</small>
+            </span>
+        </a>
+
+        <nav class="main-nav">
+            <a href="index.html">Home</a>
+            <a href="about.html">About Us</a>
+            <a href="services.html">Services</a>
+            <a href="apply.html" class="active">Apply Now</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+
+        <a href="apply.html" class="btn btn-gold nav-cta">
+            Get Consultation →
+        </a>
+
+        <button class="menu-toggle" aria-label="Open menu">☰</button>
+
+    </div>
+</header>
+
+<section class="page-hero">
+    <div class="container">
+        <span class="eyebrow light">GET STARTED</span>
+        <h1>Apply for a Service</h1>
+        <p>
+            Share your basic details and the service you need—we will
+            guide you through the required documents and next steps.
+        </p>
+    </div>
+</section>
+
+<section class="section">
+    <div class="container form-layout">
+
+        <div class="form-info">
+            <p class="eyebrow">HOW IT WORKS</p>
+            <h2>Start Your Request</h2>
+            <p>
+                Fill out the form with your contact details and select
+                the service you are looking for.
+            </p>
+
+            <div class="info-point">
+                <span>01</span>
+                <div>
+                    <h3>Share Your Requirement</h3>
+                    <p>Let us know which registration, tax filing, or service you need.</p>
+                </div>
+            </div>
+
+            <div class="info-point">
+                <span>02</span>
+                <div>
+                    <h3>Review the Process</h3>
+                    <p>Get clarity on required documents, timelines, and procedure.</p>
+                </div>
+            </div>
+
+            <div class="info-point">
+                <span>03</span>
+                <div>
+                    <h3>Begin with Clarity</h3>
+                    <p>Proceed once you confirm the scope and details.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="application-card">
+            <h2>Service Enquiry Form</h2>
+            <p class="form-subtitle">Please enter your details below.</p>
+
+            <form id="applicationForm">
+
+                <label for="fullName">Full Name *</label>
+                <input type="text" id="fullName" name="fullName" placeholder="Enter your full name" required>
+
+                <label for="phone">Phone Number *</label>
+                <input type="tel" id="phone" name="phone" placeholder="03XX-XXXXXXX" required>
+
+                <label for="email">Email Address</label>
+                <input type="email" id="email" name="email" placeholder="name@example.com">
+
+                <label for="city">City *</label>
+                <input type="text" id="city" name="city" placeholder="Enter your city" required>
+
+                <label for="service">Select Required Service *</label>
+                <select id="service" name="service" required>
+                    <option value="">Choose a service</option>
+                    <option value="Web Development">Web Development</option>
+                    <option value="SECP Registration">SECP Registration</option>
+                    <option value="Import Export">Import Export</option>
+                    <option value="NTN Registration">NTN Registration</option>
+                    <option value="STRN Registration">STRN Registration</option>
+                    <option value="Income Tax Return">Income Tax Return</option>
+                    <option value="Sales Tax Return">Sales Tax Return</option>
+                    <option value="PRA Registration">PRA Registration</option>
+                    <option value="PRA Tax Returns">PRA Tax Returns</option>
+                    <option value="Other">Other</option>
+                </select>
+
+                <label for="message">Requirement Details</label>
+                <textarea id="message" name="message" rows="5" placeholder="Briefly mention what you need help with"></textarea>
+
+                <p class="privacy-note">
+                    Please do not share CNIC numbers, passwords, PINs,
+                    or bank details in this inquiry form.
+                </p>
+
+                <button type="submit" class="btn btn-blue form-submit">
+                    Submit Inquiry →
+                </button>
+
+                <p id="formMessage" class="form-message" role="status"></p>
+            </form>
+        </div>
+
+    </div>
+</section>
+
+<footer class="site-footer">
+    <div class="container footer-grid">
+
+        <div class="footer-brand">
+            <a href="index.html" class="brand">
+                <span class="brand-mark">SA</span>
+                <span>
+                    SHAHBAZ
+                    <small>CONSULTANT & ADVISOR</small>
+                </span>
+            </a>
+            <p>
+                Practical assistance for tax, registration,
+                and business consultancy services.
+            </p>
+        </div>
+
+        <div>
+            <h3>Quick Links</h3>
+            <a href="index.html">Home</a>
+            <a href="about.html">About Us</a>
+            <a href="services.html">Services</a>
+        </div>
+
+        <div>
+            <h3>Our Services</h3>
+            <a href="services.html">Tax Consultancy</a>
+            <a href="services.html">Business Registration</a>
+            <a href="services.html">PRA Services</a>
+        </div>
+
+        <div>
+            <h3>Get In Touch</h3>
+            <a href="apply.html">Apply Now</a>
+            <a href="contact.html">Contact Us</a>
+        </div>
+
+    </div>
+
+    <div class="container copyright">
+        <p>© <span id="year">2026</span> Shahbaz Consultant & Advisor. All Rights Reserved.</p>
+    </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
